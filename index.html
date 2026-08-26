@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
     <title>Kenny | Software Engineer</title>
   </head>
 
@@ -28,16 +28,16 @@
               i am developing practical software solutions with web technologies
               and AI
             </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary"> view my projects </a>
+              <a href="#contact" class="btn btn-secondary">contact me</a>
+            </div>
           </div>
           <div class="hero-image">
             <img src="images/display.jpg" alt="displayed image" />
           </div>
         </div>
       </section>
-
-
-
-
 
       <section id="about">
         <h2>ABOUT</h2>
@@ -46,7 +46,87 @@
 
       <section id="projects">
         <h2>projects</h2>
-        <p>my software projects will appear here</p>
+        <div class="projects-grid">
+
+
+          <article class="project-card">
+            <div class="project-content">
+              <div class="project-image">
+                <img src="images/invoiceapp.png" alt="" />
+              </div>
+              <p class="project-type">JAVASCRIPT APPLICATION</p>
+              <h3>Invoice & Billing Generator</h3>
+              <p class="project-description">
+                A web app that helps small busineses create professional
+                invoices, track payments, and manage billing detail, making it
+                faster to send accurate invoices to clients and customers
+              </p>
+              <p class="project-tech">HTML . CSS . JavaScript</p>
+              <div class="project-links">
+                <a href="#">live Demo</a>
+                <a href="#">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          
+          <article class="project-card">
+            <div class="project-content">
+              <div class="project-image">
+                <img src="images/webdev.png" alt="" />
+              </div>
+              <p class="project-type">LANDING PAGE</p>
+              <h3>Freelance Web Developer Landing Page</h3>
+              <p class="project-description">
+                A landing page template built for developers and freelancers to
+                showcase their services and past work, helping potential clients
+                quickly understand what they offer and easily get in touch to
+                start a project.
+              </p>
+              <p class="project-tech">HTML . CSS . JavaScript</p>
+              <div class="project-links">
+                <a href="#">live Demo</a>
+                <a href="#">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-content">
+              <div class="project-image">
+                <img src="images/plumbingwebsite.png" alt="" />
+              </div>
+              <p class="project-type">BUSINESS WEBSITE</p>
+              <h3>Plumbing Goods & Services Website</h3>
+              <p class="project-description">
+                A responsive business website built for a plumbing goods and
+                services company, designed to showcase materials, installations,
+                services, and help customers easily get in touch for quotes
+              </p>
+              <p class="project-tech">HTML . CSS . Javascript</p>
+              <div class="project-links">
+                <a href="#">Live Demo</a>
+                <a href="#">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-content">
+              <p class="project-type">JAVASCRIPT APPLICATION</p>
+              <h3>Task management app</h3>
+              <p class="project-description">
+                A practical task management application designed to help users to
+                organise tasks, track progress and manage daily work
+              </p>
+              <p class="project-tech">HTML . CSS . Javascript</p>
+              <div class="project-links">
+                <a href="#">Live Demo</a>
+                <a href="#">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
       </section>
 
       <section id="skills">
@@ -54,9 +134,51 @@
         <p>my technical skills will appear here</p>
       </section>
 
-      <section id="contact">
+      <section id="contact" class="contact-section">
         <h2>contact</h2>
-        <p>contact information will appear here</p>
+        <div contact-content>
+          <div class="contact-intro">
+            <p class="eyebrow">GET IN TOOUCH</p>
+            <h2>lets build something useful</h2>
+            <p>
+              have a project, business idea or software problem you will like to
+              discuss? send me a message lets see hoow i can help
+            </p>
+          </div>
+          <form class="contact-form">
+            <div form-group>
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="your name"
+              />
+            </div>
+            <div form-group>
+              <label for="name">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="tell me about your project"
+              >
+              </textarea>
+            </div>
+            <div form-group>
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="your@example.com"
+              >
+            </div>
+            <button type="submit" class="btn btn-primary">
+              send message
+            </button>
+          </form>
+        </div>
       </section>
     </main>
   </body>
