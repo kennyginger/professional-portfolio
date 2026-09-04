@@ -7,26 +7,32 @@
     <title>Kenny | Software Engineer</title>
   </head>
 
+
   <body>
-    <header>
-      <h1>Kenny</h1>
-      <nav>
-        <a href="#home">home</a>
-        <a href="#about">about</a>
-        <a href="#projects">project</a>
-        <a href="#skills">skills</a>
-        <a href="#contact">contact</a>
-      </nav>
+    <header class="site-header">
+      <div class="container nav-container">
+        <a href="#home" class="logo">Kenny</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span> <span></span><span></span>
+        </button>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#home">home</a>
+          <a href="#about">about</a>
+          <a href="#projects">project</a>
+          <a href="#skills">skills</a>
+          <a href="#contact">contact</a>
+        </nav>
+      </div>
     </header>
     <main>
       <section id="home" class="hero">
-        <div class="hero-content">
+        <div class="container hero-content">
           <div class="hero-text">
             <p class="eyebrow">AI & software development</p>
-            <h2>building useful software for real problems</h2>
+            <h1>building useful software for real problems</h1>
             <p>
-              i am developing practical software solutions with web technologies
-              and AI
+              i build practical digital products that solve real problems using
+              modern technologies and AI
             </p>
             <div class="hero-actions">
               <a href="#projects" class="btn btn-primary"> view my projects </a>
@@ -39,114 +45,227 @@
         </div>
       </section>
 
-      <section id="about">
-        <h2>ABOUT</h2>
-        <p>I am learning to build practical software solutions</p>
-      </section>
-
-      <section id="projects">
-        <h2>projects</h2>
-        <div class="projects-grid">
-
-
-          <article class="project-card">
-            <div class="project-content">
-              <div class="project-image">
-                <img src="images/invoiceapp.png" alt="" />
-              </div>
-              <p class="project-type">JAVASCRIPT APPLICATION</p>
-              <h3>Invoice & Billing Generator</h3>
-              <p class="project-description">
-                A web app that helps small busineses create professional
-                invoices, track payments, and manage billing detail, making it
-                faster to send accurate invoices to clients and customers
+      <section class="about" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">ABOUT ME</p>
+            <h2>building useful digital experiences with purpose</h2>
+            <p class="section-intro">
+              i combine technology, problem-solving, and a strong understanding
+              of people to create digital experiences that are useful, clear,
+              and effective.
+            </p>
+          </div>
+          <div class="about-content">
+            <div class="about-text">
+              <h3>who i am</h3>
+              <p>
+                i am a developer focused on building practical digital products
+                and experiences i enjoy taking complex problems and turning them
+                into simple, usable solutions.
               </p>
-              <p class="project-tech">HTML . CSS . JavaScript</p>
-              <div class="project-links">
-                <a href="#">live Demo</a>
-                <a href="#">GitHub</a>
+
+              <p>
+                my approach coombines technical thinking with creativity
+                attention to detail, and a strong focus on the people who will
+                actually use what i build.
+              </p>
+            </div>
+
+            <div class="about-details">
+              <div class="about-detail">
+                <span>01</span>
+                <div>
+                  <h3>problem solver</h3>
+                  <p>
+                    i focus on understanding the problembefore deciding how to
+                    solve it
+                  </p>
+                </div>
+              </div>
+              <div class="about-detail">
+                <span>02</span>
+
+                <div>
+                  <h3>continous learner</h3>
+                  <p>
+                    i continuously improve my technical knowledge and
+                    development process.
+                  </p>
+                </div>
+              </div>
+              <div class="about-detail">
+                <span>03</span>
+                <div>
+                  <h3>detail driven</h3>
+                  <p>
+                    i care about the small details that make digital experience
+                    feel polished
+                  </p>
+                </div>
               </div>
             </div>
-          </article>
-
-          
-          <article class="project-card">
-            <div class="project-content">
-              <div class="project-image">
-                <img src="images/webdev.png" alt="" />
-              </div>
-              <p class="project-type">LANDING PAGE</p>
-              <h3>Freelance Web Developer Landing Page</h3>
-              <p class="project-description">
-                A landing page template built for developers and freelancers to
-                showcase their services and past work, helping potential clients
-                quickly understand what they offer and easily get in touch to
-                start a project.
-              </p>
-              <p class="project-tech">HTML . CSS . JavaScript</p>
-              <div class="project-links">
-                <a href="#">live Demo</a>
-                <a href="#">GitHub</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-content">
-              <div class="project-image">
-                <img src="images/plumbingwebsite.png" alt="" />
-              </div>
-              <p class="project-type">BUSINESS WEBSITE</p>
-              <h3>Plumbing Goods & Services Website</h3>
-              <p class="project-description">
-                A responsive business website built for a plumbing goods and
-                services company, designed to showcase materials, installations,
-                services, and help customers easily get in touch for quotes
-              </p>
-              <p class="project-tech">HTML . CSS . Javascript</p>
-              <div class="project-links">
-                <a href="#">Live Demo</a>
-                <a href="#">GitHub</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-content">
-              <p class="project-type">JAVASCRIPT APPLICATION</p>
-              <h3>Task management app</h3>
-              <p class="project-description">
-                A practical task management application designed to help users to
-                organise tasks, track progress and manage daily work
-              </p>
-              <p class="project-tech">HTML . CSS . Javascript</p>
-              <div class="project-links">
-                <a href="#">Live Demo</a>
-                <a href="#">GitHub</a>
-              </div>
-            </div>
-          </article>
+          </div>
         </div>
       </section>
 
-      <section id="skills">
-        <h2>skills</h2>
-        <p>my technical skills will appear here</p>
+      <section id="projects">
+        <div class="container">
+          <h2>projects</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-content">
+                <div class="project-image">
+                  <img src="images/invoiceapp.png" alt="" />
+                </div>
+                <p class="project-type">JAVASCRIPT APPLICATION</p>
+                <h3>Invoice & Billing Generator</h3>
+                <p class="project-description">
+                  A web app that helps small busineses create professional
+                  invoices, track payments, and manage billing detail, making it
+                  faster to send accurate invoices to clients and customers
+                </p>
+                <p class="project-tech">HTML . CSS . JavaScript</p>
+                <div class="project-links">
+                  <a href="#">live Demo</a>
+                  <a href="#">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-content">
+                <div class="project-image">
+                  <img src="images/webdev.png" alt="" />
+                </div>
+                <p class="project-type">LANDING PAGE</p>
+                <h3>Freelance Web Developer Landing Page</h3>
+                <p class="project-description">
+                  A landing page template built for developers and freelancers
+                  to showcase their services and past work, helping potential
+                  clients quickly understand what they offer and easily get in
+                  touch to start a project.
+                </p>
+                <p class="project-tech">HTML . CSS . JavaScript</p>
+                <div class="project-links">
+                  <a href="#">live Demo</a>
+                  <a href="#">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-content">
+                <div class="project-image">
+                  <img src="images/plumbingwebsite.png" alt="" />
+                </div>
+                <p class="project-type">BUSINESS WEBSITE</p>
+                <h3>Plumbing Goods & Services Website</h3>
+                <p class="project-description">
+                  A responsive business website built for a plumbing goods and
+                  services company, designed to showcase materials,
+                  installations, services, and help customers easily get in
+                  touch for quotes
+                </p>
+                <p class="project-tech">HTML . CSS . Javascript</p>
+                <div class="project-links">
+                  <a href="#">Live Demo</a>
+                  <a href="#">GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-content">
+                <p class="project-type">JAVASCRIPT APPLICATION</p>
+                <h3>Task management app</h3>
+                <p class="project-description">
+                  A practical task management application designed to help users
+                  to organise tasks, track progress and manage daily work
+                </p>
+                <p class="project-tech">HTML . CSS . Javascript</p>
+                <div class="project-links">
+                  <a href="#">Live Demo</a>
+                  <a href="#">GitHub</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="skills-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">SKILLS</p>
+            <h2>what i can build and contribute</h2>
+            <p class="section-intro">
+              i focus on building practical digital experiences with modern web
+              technologies, thoughtful problem-solving, and ai assisted
+              development
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-item">
+              <span>01</span>
+              <div>
+                <h3>frontend development</h3>
+                <p>
+                  building responsive and accessible interfaces using HTML, CSS,
+                  and Javascript
+                </p>
+              </div>
+            </article>
+
+            <article class="skill-item">
+              <span>02</span>
+              <div>
+                <h3>interactive Web</h3>
+                <p>
+                  turning user requirements into practical browser-based
+                  application with JavaScript
+                </p>
+              </div>
+            </article>
+
+            <article class="skill-item">
+              <span>03</span>
+              <div>
+                <h3>Responsive UI Designs</h3>
+                <p>
+                  creating interfaces that remain clear, usable and polished
+                  accross different screen sizes
+                </p>
+              </div>
+            </article>
+
+            <article class="skill-item">
+              <span>04</span>
+              <div>
+                <h3>AI-Assisted development</h3>
+                <p>
+                  Using AI strategically to research, develop, evaluate, and
+                  improve software solutions
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
       </section>
 
       <section id="contact" class="contact-section">
-        <h2>contact</h2>
-        <div contact-content>
-          <div class="contact-intro">
-            <p class="eyebrow">GET IN TOOUCH</p>
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">GET IN TOUCH</p>
             <h2>lets build something useful</h2>
-            <p>
+            <p class="section-intro">
               have a project, business idea or software problem you will like to
-              discuss? send me a message lets see hoow i can help
+              discuss? send me a message lets see how i can help
             </p>
           </div>
           <form class="contact-form">
-            <div form-group>
+            <div class="form-group">
               <label for="name">Name</label>
               <input
                 type="text"
@@ -155,31 +274,47 @@
                 placeholder="your name"
               />
             </div>
-            <div form-group>
-              <label for="name">Message</label>
-              <textarea
-                id="message"
-                name="message"
-                rows="6"
-                placeholder="tell me about your project"
-              >
-              </textarea>
-            </div>
-            <div form-group>
+            <div class="form-group">
               <label for="email">Email</label>
               <input
                 type="email"
                 id="email"
                 name="email"
                 placeholder="your@example.com"
-              >
+              />
             </div>
-            <button type="submit" class="btn btn-primary">
-              send message
-            </button>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="tell me about your project"
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">send message</button>
           </form>
         </div>
       </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <a href="#home" class="logo">Kenny</a>
+          <p>Building useful products for real problems</p>
+        </div>
+        <nav class="footer-nav" aria-label="footer navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#project">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="container footer-bottom">
+        <p>&copy; 2026 Kenny. all rights reserved</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
   </body>
 </html>
